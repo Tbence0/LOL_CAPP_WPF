@@ -1,0 +1,15 @@
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\bin\Debug\net8.0\LolCLI_V2.exe
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\bin\Debug\net8.0\LolCLI_V2.deps.json
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\bin\Debug\net8.0\LolCLI_V2.runtimeconfig.json
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\bin\Debug\net8.0\LolCLI_V2.dll
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\bin\Debug\net8.0\LolCLI_V2.pdb
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\obj\Debug\net8.0\LolCLI_V2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\obj\Debug\net8.0\LolCLI_V2.AssemblyInfoInputs.cache
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\obj\Debug\net8.0\LolCLI_V2.AssemblyInfo.cs
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\obj\Debug\net8.0\LolCLI_V2.csproj.CoreCompileInputs.cache
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\obj\Debug\net8.0\LolCLI_V2.dll
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\obj\Debug\net8.0\refint\LolCLI_V2.dll
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\obj\Debug\net8.0\LolCLI_V2.pdb
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\obj\Debug\net8.0\LolCLI_V2.genruntimeconfig.cache
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\obj\Debug\net8.0\ref\LolCLI_V2.dll
+C:\Users\Tamás Bence\Desktop\orai_hazi\aemafet\LolCLI_V2\LolCLI_V2\bin\Debug\net8.0\champions2017_V2.txt
